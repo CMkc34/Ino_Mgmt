@@ -100,12 +100,12 @@ The plan's hour estimates turned out to measure the wrong thing. They counted th
 
 | # | Open point | Issue |
 |---|---|---|
-| 1 | Review the trend scan draft and its two open decisions | #10, #15 |
-| 2 | Review the scoring guide, the 35 scores and the profile; five open decisions | #11, #13, #20 |
+| 1 | ~~Review the trend scan draft and its two open decisions~~ Done 5 December 2026 | #10, #15 |
+| 2 | Review the scoring guide: three of five decisions done 5 December 2026; open: the 35 scores and the profile | #11, #13 |
 | 3 | Own reasoning for the method decisions; spot-check of the query ratings | #26 |
 | 4 | Read the code with the self-study notes | #7 |
 | 5 | Presentation dry run | #17 |
-| 6 | Set the repository description and topics on GitHub | #16 |
+| 6 | Set the repository description and topics on GitHub (text approved 5 December 2026; to be entered by the owner) | #16 |
 | 7 | Decide whether AC-3.11 is accepted as it is | |
 
 ## 7. Acceptance
