@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Type** | Reusable tool with a worked example |
-| **Status** | Draft for the project owner's review (see "Open decisions" at the end) |
+| **Status** | Partly approved. The weights, the opportunity definitions and the business cases were approved by the project owner on 5 December 2026; the 35 scores and the profile are still first drafts (see "Open decisions" at the end) |
 | **Method** | [Scoring model method v1.0](../../docs/design/scoring-model-method.md), approved before any opportunity was scored |
 | **Input** | The shortlist of the [trend scan](../../trend-scans/2026-11_ai-in-industrial-manufacturing.md), applied to a fictional [reference organisation](reference-organisation.md) |
 | **Results** | [`scoring_ranking.csv`](../../data/processed/scoring_ranking.csv) and three more tables in [`data/processed/`](../../data/processed/) |
@@ -33,7 +33,7 @@ This model ranks opportunities for one organisation on five weighted criteria (v
 
 **Weights.** They were set before scoring (decision OD-5) and not changed afterwards.
 
-| Criterion | Weight | Reasoning (first draft, for the owner to confirm) |
+| Criterion | Weight | Reasoning (proposed by the AI assistant, accepted by the owner without changes on 5 December 2026) |
 |---|---|---|
 | Market attractiveness | 0.25 | With a digital budget of about EUR 2 million a year, an opportunity has to be worth enough to matter |
 | Technical feasibility | 0.25 | A data team of about ten cannot carry research-stage technology; what cannot be built is worth nothing |
@@ -100,7 +100,7 @@ The service copilot is the only opportunity expected to show value within a year
 
 > **Illustrative.** Every input is an assumption for a fictional company ([`business-case.csv`](reference-case/business-case.csv)). The break-even column is the part to rely on.
 
-Ranks 2 and 3 are tied; predictive maintenance was taken as the second case because its benefit can be tied to a countable driver (service contracts).
+Ranks 2 and 3 are tied; predictive maintenance was taken as the second case because its benefit can be tied to a countable driver (service contracts). The owner accepted this choice on 5 December 2026.
 
 | | Digital twin | Predictive maintenance service |
 |---|---|---|
@@ -175,6 +175,9 @@ This section is removed once the draft is approved.
 
 1. **The scores.** All 35 are a first pass by the AI assistant. Review each against the rubric and change what you would score differently. Start with the 19 that rest on assumptions, and with strategic fit.
 2. **The reference organisation.** Rewrite the profile in your own words and adjust it to your engineering experience (design review, decision D-4).
-3. **The weights.** Confirm or change them. The reasoning in section 1 is a first draft by the AI assistant; replace it with your own.
-4. **The opportunity definitions.** Each area became one concrete use. You may define a use differently or split an area into an internal use and an offering.
-5. **The second business case.** Predictive maintenance was chosen over the tied AI visual inspection. Confirm or switch.
+
+## Review record
+
+| Date | Decision by the project owner |
+|---|---|
+| 5 December 2026 | The assistant's proposals accepted without changes: the weights and their reasoning, the seven opportunity definitions, and predictive maintenance as the second business case |

@@ -6,6 +6,12 @@ The dates show that the work ran far ahead of the charter's schedule. From 13 No
 
 ---
 
+## Owner's review, 5 December 2026
+
+- **Done:** Trend scan on AI in industrial manufacturing approved. Discovery mapping confirmed. In the scoring guide, the weights, the opportunity definitions and the second business case accepted as proposed. Issues #10, #14, #18 and #20 closed. The owner approved a new repository description and topics, but the assistant's access cannot change repository settings; the owner sets them by hand.
+- **Open:** The 35 scores and the company profile (#11, #13); own reasoning for the method decisions and spot-check of the query ratings (#26); reading the code (#7); presentation dry run (#17); sign-off (#19). The second trend scan has not been reviewed.
+- **Schedule:** The project owner set the end date of 8 December aside on 5 December; no new date has been fixed.
+
 ## Additions after the Must scope, from 13 November 2026
 
 The project owner lifted the scope freeze for five items (change request CR-7).

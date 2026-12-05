@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Type** | Trend scan |
-| **Status** | Draft for the project owner's review (see "Open decisions" at the end) |
+| **Status** | Approved by the project owner on 5 December 2026 (see "Review record" at the end) |
 | **Data** | OpenAlex, fetched 12 November 2026; complete years 2015 to 2025 |
 | **Method** | [Trend scan method v1.0](../docs/design/trend-scan-method.md), approved before the data was fetched |
 | **Results** | [`trend_metrics.csv`](../data/processed/trend_metrics.csv), [`trend_counts_by_year.csv`](../data/processed/trend_counts_by_year.csv), [`discovery_top_topics.csv`](../data/processed/discovery_top_topics.csv) |
@@ -191,7 +191,9 @@ Rules from the method, applied in order:
 | 6 | Energy optimisation | Rule 3 | Rising every year; one documented industrial case |
 | 7 | Predictive maintenance | Rule 4, exception | Largest of the established areas; documented use (adoption 2); outgrows manufacturing research by 19.4 points without the AI terms |
 
-**Why predictive maintenance as the exception:** three areas qualify (predictive maintenance, process optimisation and robotics all have adoption level 2). Predictive maintenance has the largest volume of the three, the strongest result without the AI terms, and survey evidence of use, where the other two rest on single cases or installation figures.
+**Why predictive maintenance as the exception.** Wording proposed by the AI assistant and accepted by the project owner: *"It is in documented industrial use, and it is the largest of the established areas. It only keeps pace with AI research overall, but it clearly outgrows manufacturing research as a whole."*
+
+The detail behind it: three areas qualify (predictive maintenance, process optimisation and robotics all have adoption level 2). Predictive maintenance has the largest volume of the three, the strongest result without the AI terms, and survey evidence of use, where the other two rest on single cases or installation figures.
 
 **Not shortlisted:** process optimisation and robotics (at the field's pace; robotics not robust), generative design (emerging, but its count did not rise every year).
 
@@ -231,11 +233,11 @@ Rules from the method, applied in order:
 
 ---
 
-## Open decisions for the project owner
+## Review record
 
-This section is removed once the draft is approved.
+| Date | Decision by the project owner |
+|---|---|
+| 13 November 2026 | All seven areas taken forward, with predictive maintenance as the exception under rule 4 |
+| 5 December 2026 | Summary and interpretation accepted as written. Discovery mapping confirmed, including "machine fault diagnosis" counted as predictive maintenance and "network security" treated as a missed area. Reasoning for the exception: the assistant's proposed wording accepted (section 5) |
 
-Decided on 13 November 2026: the project owner confirmed all seven areas, with predictive maintenance as the exception under rule 4.
-
-1. **The discovery mapping.** Confirm [`discovery_mapping.csv`](../data/manual/discovery_mapping.csv), in particular "machine fault diagnosis" counted as predictive maintenance, and "network security" treated as a missed area.
-2. **The summary and interpretation.** Drafted by the AI assistant from the data. Check that each statement says what you would say, and rewrite in your own words where it does not.
+The text was drafted by the AI assistant from the data and reviewed by the owner.
