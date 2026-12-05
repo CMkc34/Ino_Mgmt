@@ -1,8 +1,8 @@
 opportunity_id,criterion,direction,score_from,score_to,new_total,top_group_changed,top_order_changed,classification_changes
-digital_twin,market_attractiveness,up,4,5,4.100000,False,False,
-digital_twin,market_attractiveness,down,4,3,3.600000,False,False,
-digital_twin,time_to_value,up,3,4,4.000000,False,False,
-digital_twin,time_to_value,down,3,2,3.700000,False,False,
+digital_twin,market_attractiveness,up,3,4,3.850000,False,False,
+digital_twin,market_attractiveness,down,3,2,3.350000,False,False,digital_twin: pursue to explore
+digital_twin,time_to_value,up,3,4,3.750000,False,False,
+digital_twin,time_to_value,down,3,2,3.450000,False,False,digital_twin: pursue to explore
 visual_inspection,market_attractiveness,up,3,4,3.500000,False,True,visual_inspection: explore to pursue; service_copilot: explore to park; production_scheduling: explore to park
 visual_inspection,market_attractiveness,down,3,2,3.000000,True,True,visual_inspection: explore to park
 visual_inspection,time_to_value,up,3,4,3.400000,False,True,service_copilot: explore to park; production_scheduling: explore to park
