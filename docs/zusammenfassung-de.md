@@ -33,18 +33,18 @@ Digitale Zwillinge führen bei beiden Signalen. Industrielle Copiloten zeigen da
 
 | Einstufung | Vorhaben |
 |---|---|
-| **Verfolgen** | Digitaler Zwilling für die virtuelle Inbetriebnahme: 3,85 von 5 Punkten, in allen 1.000 Durchläufen auf Platz 1 |
-| **Prüfen** | Vorausschauende Instandhaltung als Service, KI-Sichtprüfung als Maschinenoption, Service-Copilot, KI-gestützte Fertigungsplanung: 3,15 bis 3,25 Punkte, zu nah beieinander für eine Rangfolge |
-| **Zurückstellen** | Energieoptimierter Betriebsmodus, KI-gestützter 3D-Druck von Teilen: unter 2,5 Punkte |
+| **Verfolgen** | Digitaler Zwilling für die virtuelle Inbetriebnahme: 3,60 von 5 Punkten, in 999 von 1.000 Durchläufen auf Platz 1. Die Einstufung hängt an zwei geschätzten Werten |
+| **Prüfen** | Service-Copilot für die eigenen Servicetechniker (3,35 Punkte, knapp unter der Schwelle), vorausschauende Instandhaltung als Service und KI-Sichtprüfung als Maschinenoption (je 3,25) |
+| **Zurückstellen** | KI-gestützte Fertigungsplanung, energieoptimierter Betriebsmodus, KI-gestützter 3D-Druck von Teilen |
 
 **Wirtschaftlichkeit.** Der digitale Zwilling amortisiert sich innerhalb von drei Jahren, wenn er 3,4 % der Inbetriebnahmestunden einspart. Hersteller berichten von 25 % bis 70 %.
 
-**Empfehlung.** Mit dem digitalen Zwilling beginnen. Unter den vier eng beieinanderliegenden Vorhaben nicht nach Rang entscheiden, sondern zuerst die jeweils entscheidende Schätzung absichern, meist den jährlichen Wert.
+**Empfehlung.** Mit dem digitalen Zwilling als gemessenem Pilotprojekt an einem Maschinentyp beginnen und parallel den Service-Copilot erproben. Bei den beiden offenen Vorhaben zuerst den jährlichen Wert absichern.
 
 ## Was die Analysen nicht leisten
 
 - **Veröffentlichungen sind keine Anwendung.** Forschung kann der Praxis um Jahre vorauslaufen. Die Einsatzbelege gleichen das nur grob aus und stammen teils von Anbietern.
-- **Das Unternehmen ist fiktiv, die Bewertungen sind Einschätzungen.** 19 von 35 beruhen auf Annahmen, und genau diese entscheiden über das Mittelfeld der Rangfolge.
+- **Das Unternehmen ist fiktiv, die Bewertungen sind Einschätzungen.** 19 von 35 beruhen auf Annahmen, und genau diese entscheiden über das Mittelfeld der Rangfolge. Der Projektinhaber hat alle Bewertungen einzeln geprüft und drei davon geändert.
 - **Die Suchbegriffe bestimmen das Ergebnis.** Sie wurden an Stichproben geprüft, aber nur auf Treffergenauigkeit, nicht auf Vollständigkeit.
 
 ## Wie das Projekt entstanden ist
