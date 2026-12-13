@@ -20,7 +20,7 @@ Research on AI in manufacturing grew about 35% a year from 2020 to 2025. Measure
 
 ### 2. Opportunity scoring: what should a machine builder do first?
 
-A reusable scoring model, applied to the seven shortlisted areas for a fictional machine builder. One opportunity, a digital twin for virtual commissioning, ranks first in every one of 1,000 runs with varied weights. Four others are too close to call, and the model says so instead of forcing a ranking.
+A reusable scoring model, applied to the seven shortlisted areas for a fictional machine builder. One opportunity, a digital twin for virtual commissioning, ranks first in 999 of 1,000 runs with varied weights, though its "pursue" rests on two estimated scores. A service copilot comes a clear second. The next three are too close to call, and the model says so instead of forcing a ranking.
 
 [![Rank stability](outputs/figures/scoring_rank_stability.png)](tools/opportunity-scoring/)
 

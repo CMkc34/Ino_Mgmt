@@ -144,7 +144,7 @@ scoring:
   # run the model on another set of opportunities; no code changes needed.
   input_dir: tools/opportunity-scoring/reference-case
   # Shown on the charts, so nobody mistakes the numbers for facts.
-  data_label: "First-pass scores, to be reviewed by the project owner."
+  data_label: "Scores drafted by the AI assistant and reviewed by the project owner."
 
   # Starting weights from decision OD-5. They must sum to 1.
   weights:

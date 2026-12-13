@@ -9,12 +9,11 @@ visual_inspection,time_to_value,up,3,4,3.400000,True,True,
 visual_inspection,time_to_value,down,3,2,3.100000,False,False,visual_inspection: explore to park
 visual_inspection,risk,up,3,4,3.400000,True,True,
 visual_inspection,risk,down,3,2,3.100000,False,False,visual_inspection: explore to park; production_scheduling: park to explore
-additive_manufacturing,market_attractiveness,up,2,3,2.550000,False,False,
-additive_manufacturing,market_attractiveness,down,2,1,2.050000,False,False,
-additive_manufacturing,time_to_value,up,2,3,2.450000,False,False,
-additive_manufacturing,time_to_value,down,2,1,2.150000,False,False,
-additive_manufacturing,risk,up,4,5,2.450000,False,False,
-additive_manufacturing,risk,down,4,3,2.150000,False,False,
+additive_manufacturing,market_attractiveness,up,1,2,2.300000,False,False,
+additive_manufacturing,time_to_value,up,2,3,2.200000,False,False,
+additive_manufacturing,time_to_value,down,2,1,1.900000,False,False,
+additive_manufacturing,risk,up,4,5,2.200000,False,False,
+additive_manufacturing,risk,down,4,3,1.900000,False,False,
 service_copilot,market_attractiveness,up,3,4,3.600000,False,False,service_copilot: explore to pursue
 service_copilot,market_attractiveness,down,3,2,3.100000,True,True,service_copilot: explore to park; production_scheduling: park to explore
 service_copilot,time_to_value,up,4,5,3.500000,False,False,service_copilot: explore to pursue

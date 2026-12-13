@@ -101,7 +101,7 @@ The plan's hour estimates turned out to measure the wrong thing. They counted th
 | # | Open point | Issue |
 |---|---|---|
 | 1 | ~~Review the trend scan draft and its two open decisions~~ Done 5 December 2026 | #10, #15 |
-| 2 | Review the scoring guide: three of five decisions done 5 December 2026; open: the 35 scores and the profile | #11, #13 |
+| 2 | Review the scoring guide: weights, definitions and business cases done 5 December 2026; all 35 scores reviewed 5 and 13 December 2026; open: the profile and the second business case | #11, #13 |
 | 3 | Own reasoning for the method decisions; spot-check of the query ratings | #26 |
 | 4 | Read the code with the self-study notes | #7 |
 | 5 | Presentation dry run | #17 |

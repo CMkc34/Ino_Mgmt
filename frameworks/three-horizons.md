@@ -45,18 +45,18 @@ The seven opportunities of the [scoring model](../tools/opportunity-scoring/), f
 | Opportunity | Horizon | Why | Class in the scoring |
 |---|---|---|---|
 | Digital twin for virtual commissioning | 1 | Makes the core engineering process faster and cheaper | pursue |
-| AI-based scheduling in own plants | 1 | Makes the core production process more efficient | explore |
+| AI-based scheduling in own plants | 1 | Makes the core production process more efficient | park |
 | AI visual inspection as a machine option | 1 | A new feature on the existing product, for existing customers | explore |
 | Predictive maintenance as a service | 2 | A new, recurring revenue stream and a different business model: selling uptime instead of machines | explore |
-| Service copilot | 2 | Changes how service is delivered and could become a paid product | explore |
+| Service copilot for own technicians | 1 | Makes the core service process faster; selling it to customers' operators would be a later Horizon 2 step | explore |
 | Energy-optimised operating mode | 3 | Depends on customer demand and on evidence that does not exist yet | park |
 | AI-supported 3D printing of parts | 3 | Depends on technology that is not yet in series use | park |
 
 **What the horizon view adds to the ranking**
 
-- **The only "pursue" is a Horizon 1 improvement.** That is not a coincidence. The scoring rewards feasibility, short time to value and low risk, and those are exactly the properties of Horizon 1. A weighted scoring model will tend to favour the core.
-- **The strategy asks for Horizon 2.** Growing service revenue from 20% to 30% is a Horizon 2 goal, and the two Horizon 2 opportunities are both in "explore". If the company funds only what the ranking puts first, it improves engineering efficiency and makes no progress on its first strategic goal.
-- **Both Horizon 2 opportunities hinge on the same unknown**: whether customers will share machine data and pay for a service. One round of customer conversations would inform both.
+- **The only "pursue" is a Horizon 1 improvement, and so is the runner-up.** That is not a coincidence. The scoring rewards feasibility, short time to value and low risk, and those are exactly the properties of Horizon 1. A weighted scoring model will tend to favour the core.
+- **The strategy asks for Horizon 2.** Growing service revenue from 20% to 30% is a Horizon 2 goal, and the only Horizon 2 opportunity, predictive maintenance as a service, is in "explore". If the company funds only what the ranking puts first, it improves engineering efficiency and makes no progress on its first strategic goal.
+- **The Horizon 2 opportunity hinges on one unknown**: whether customers will share machine data and pay for a service. Offering the copilot to customers later would depend on the same question, so one round of customer conversations would inform both.
 - **Horizon 3 is thin.** Two parked items are not a deliberate set of options; they are what was left over. A company that wants options would choose them on purpose, for example from the areas the [trend scan's discovery step](../trend-scans/2026-11_ai-in-industrial-manufacturing.md) found missing: security of connected factories, or AI in materials development.
 
 **A recommendation that the ranking alone would not give:** fund the digital twin, and also fund the customer conversations for predictive maintenance out of a separate, smaller budget that is judged by what is learned, not by payback. Otherwise the portfolio serves one of three strategic goals.
@@ -64,7 +64,7 @@ The seven opportunities of the [scoring model](../tools/opportunity-scoring/), f
 ## Limits of this example
 
 - The horizon assignments are judgements, and the line between Horizon 1 and 2 is not sharp. AI visual inspection would be Horizon 2 if it were sold as a separate product to non-customers.
-- The company is fictional and the scores are first-pass judgements.
+- The company is fictional, and the scores are judgements drafted by an AI assistant and reviewed by the project owner.
 - Seven opportunities are a small portfolio. The observation that scoring favours Horizon 1 is a tendency to watch for, not a proven rule.
 
 ## Sources

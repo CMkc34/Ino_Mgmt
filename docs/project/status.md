@@ -6,6 +6,11 @@ The dates show that the work ran far ahead of the charter's schedule. From 13 No
 
 ---
 
+## Score review, 5 to 13 December 2026
+
+- **Done:** The owner reviewed all 35 scores of the scoring model, one opportunity at a time. Three scores changed and one opportunity was redefined; two of the changes corrected errors in the first draft that a check against the rubric found. The digital twin stays the only "pursue" (3.85 → 3.60); the service copilot rises to second; scheduling moves to "park". The owner added a limitation: no criterion rewards being hard to copy.
+- **Open:** The company profile; the second business case; own reasoning for the method decisions (#26); reading the code (#7); dry run (#17); sign-off (#19).
+
 ## Owner's review, 5 December 2026
 
 - **Done:** Trend scan on AI in industrial manufacturing approved. Discovery mapping confirmed. In the scoring guide, the weights, the opportunity definitions and the second business case accepted as proposed. Issues #10, #14, #18 and #20 closed. The owner approved a new repository description and topics, but the assistant's access cannot change repository settings; the owner sets them by hand.
